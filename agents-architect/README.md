@@ -1,14 +1,14 @@
 # Agents Architect
 
 <p align="center">
-  <a href="https://github.com/anomalyco/opencode">
+  <a href="https://github.com/gottigjavier/skills/tree/main/agents-architect">
     <img src="https://img.shields.io/badge/Built%20with-OpenCode-blue?style=flat&logo=aiagent" alt="Built with OpenCode">
   </a>
   <a href="https://opensource.org/licenses/MIT">
     <img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="License MIT">
   </a>
   <a href="https://GitHub.com/anomalyco/opencode/releases">
-    <img src="https://img.shields.io/github/v/release/anomalyco/opencode?include_prereleases&label=Release" alt="Release">
+    <img src="https://img.shields.io/badge/Release-1.8.0-blue" alt="Release">
   </a>
 </p>
 
@@ -163,7 +163,7 @@ Contributions are welcome. Please read the [contributing guidelines](CONTRIBUTIN
 
 If you find a bug or have a suggestion:
 
-1. Check [existing issues](https://github.com/anomalyco/opencode/issues)
+1. Check [existing issues](https://github.com/gottigjavier/skills/issues)
 2. Open a new issue with detailed context
 3. Include reproduction steps if applicable
 
@@ -174,5 +174,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ---
 
 <p align="center">
-  Built with 🛠️ by <a href="https://github.com/gottigjavier/skills">Gottig Javier</a>
+  Built with 🛠️ by <a href="https://gottigjavier.github.io/gottigweb/index.html" target="_blank">Gottig Javier</a>
 </p>
